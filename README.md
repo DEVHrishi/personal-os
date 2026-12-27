@@ -41,3 +41,6 @@ Project foundation in progress.
 
 See the `docs/` directory for architecture,
 requirements and engineering decisions.
+
+For backend prerequisites, local database configuration, and run/build/test
+commands, see [`backend/README.md`](backend/README.md).
